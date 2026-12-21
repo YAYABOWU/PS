@@ -1,0 +1,61 @@
+{
+  "output_format": "jpg",
+  "jpg_quality": 90,
+  "photoshop": {
+    "visible": false,
+    "exit_after_complete": true
+  },
+  "default_templates": [
+    "1.psd",
+    "2.psd"
+  ],
+  "default_keywords": [
+    "cities.txt"
+  ],
+  "skip_existing": false,
+  "auto_fit_text": false,
+  "auto_fit_min_size": 8.0,
+  "max_retries": 1,
+  "naming_pattern": "{template}",
+  "output_layout": "by_keyword",
+  "max_width": 0,
+  "max_height": 0,
+  "background_color": "#FFFFFF",
+  "png_optimize": true,
+  "open_output_after_complete": false,
+  "play_sound_after_complete": false,
+  "project": "无敌 - Photoshop批量图片生成工具",
+  "version": "3.0",
+  "profiles": {
+    "默认": {
+      "output_format": "jpg",
+      "jpg_quality": 90,
+      "photoshop": {
+        "visible": false,
+        "exit_after_complete": true
+      },
+      "default_templates": [
+        "1.psd",
+        "2.psd"
+      ],
+      "default_keywords": [
+        "cities.txt"
+      ],
+      "skip_existing": false,
+      "auto_fit_text": false,
+      "auto_fit_min_size": 8.0,
+      "max_retries": 1,
+      "naming_pattern": "{template}",
+      "output_layout": "by_keyword",
+      "max_width": 0,
+      "max_height": 0,
+      "background_color": "#FFFFFF",
+      "png_optimize": true,
+      "open_output_after_complete": false,
+      "play_sound_after_complete": false,
+      "project": "无敌 - Photoshop批量图片生成工具",
+      "version": "3.0"
+    }
+  },
+  "active_profile": "默认"
+}

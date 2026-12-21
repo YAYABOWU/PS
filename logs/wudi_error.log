@@ -1,0 +1,8 @@
+[2026-12-20 00:30:49] batch summary: completed success=642 failed=0 existing=0 skipped=0 retried=0 elapsed=474s
+[2026-12-21 10:19:58] 模板 1.psd 已在 Photoshop 中打开，为避免改动或关闭未保存的文档已跳过（请先关闭该文档后重试）
+[2026-12-21 10:19:58] 模板 2.psd 已在 Photoshop 中打开，为避免改动或关闭未保存的文档已跳过（请先关闭该文档后重试）
+[2026-12-21 10:19:58] batch summary: completed success=0 failed=0 existing=0 skipped=642 retried=0 elapsed=0s
+[2026-12-21 10:20:06] 模板 1.psd 已在 Photoshop 中打开，为避免改动或关闭未保存的文档已跳过（请先关闭该文档后重试）
+[2026-12-21 10:20:06] 模板 2.psd 已在 Photoshop 中打开，为避免改动或关闭未保存的文档已跳过（请先关闭该文档后重试）
+[2026-12-21 10:20:06] batch summary: completed success=0 failed=0 existing=0 skipped=642 retried=0 elapsed=0s
+[2026-12-21 10:27:48] batch summary: completed success=642 failed=0 existing=0 skipped=0 retried=0 elapsed=424s
